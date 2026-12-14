@@ -1,0 +1,34 @@
+#### Home Lab Aspirations:
+ 
+Ideas I'd like to try once prices come down or I come across a good deal. Nothing here is a firm plan, and the order isn't set. It's a running list of where I'd like the lab to go.
+ 
+##### Network
+- Install **OpenWrt** on my router and refine its Access Control List (ACL)
+- Set up a **VLAN** separate from my main home network, using **iptables** as the firewall
+- Practice **subnetting** across the lab and home networks
+- Add a managed switch and a few Wi-Fi access points around the house, wired back to the switch and router
+ 
+##### Monitoring & Logging
+- Run **Snort** on OpenWrt for real-time network monitoring
+- Set up a central **syslog** server, with syslog daemons on my other machines sending their logs to it
+- Pull everything into one place, ideally with a dashboard or network alerts
+ 
+##### Hardware & Infrastructure
+- Use a few **micro desktops**, each hosting a different service
+- Run **Ubuntu Server** with **LVM** for flexible storage
+- Figure out **Proxmox** vs. **Docker/Kubernetes**, since Proxmox adds overhead
+- Put the server(s) on a **UPS**
+- Pick up bulk DDR4 RAM, maybe by pulling it from cheap bulk desktops instead of running them all (power draw adds up)
+- Try hosting a local LLM (**Qwen**)
+- Keep an eye on **GovDeals.com** for networking gear, servers, and micro desktops, and a rack-mounted drive bay if I ever go back to rack hardware
+ 
+##### Cybersecurity Lab
+- Run vulnerable VMs and older OS versions as practice targets
+- Use old laptops as physical targets: scan for vulnerabilities, then exploit version-specific flaws with **Metasploit** (payloads, reverse shells, etc.)
+- Build a dedicated pentesting and CTF VM for **NCL**, **TryHackMe**, **Cylab**, and **HackTheBox**
+ 
+##### Self-Hosted Apps & Red Team Practice
+- Run my own projects (including **Linux One** and **Linux Two**) with local domains
+- Host web apps (HTML/CSS, Python, Java, **SvelteKit**) with a **PostgreSQL** database to practice SQL
+- Put an **Nginx reverse proxy** in front of the Apache servers and database, then try to break into my own setup as practice toward an eventual red team certification
+ 
