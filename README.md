@@ -1,9 +1,9 @@
 # Home_Lab
 This is documentation for my Homelab as a Cybersecurity Student at Old Dominion University. This HomeLab is entirely self-driven and funded. None of the work here is tied to university assignments it represents my exploration, experimentation, struggles, and skill development in cybersecurity related topics ranging from system administration to networking and everything in between. That's not to say there won't be University related projects in this repository, however they will be properly disclosed with proper documentation. 
 
-#### Current HomeLab Architecture:
+#### Home Lab Architecture as of 2025:
 
-##### Hardware
+##### Hardware:
 1. 2 Insignia 8ft Cat 6a Ethernet Patch Cables
 2. 1 Insignia 100ft Cat 6a Ethernet Cable
 3. 1 TP-Link 5-Port 2.5 Gig Multi-Gigabit Desktop Unmanaged Switch
